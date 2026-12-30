@@ -1,18 +1,19 @@
 line 01: original content for forge live test
 line 02: original content for forge live test
-line 03: original content for forge live test
+line 03: MODIFIED on head
 line 04: original content for forge live test
 line 05: original content for forge live test
 line 06: original content for forge live test
 line 07: original content for forge live test
 line 08: original content for forge live test
 line 09: original content for forge live test
-line 10: original content for forge live test
+line 10: MODIFIED on head
 line 11: original content for forge live test
 line 12: original content for forge live test
 line 13: original content for forge live test
 line 14: original content for forge live test
 line 15: original content for forge live test
+line 15b: INSERTED on head
 line 16: original content for forge live test
 line 17: original content for forge live test
 line 18: original content for forge live test
